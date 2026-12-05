@@ -1,7 +1,7 @@
 # Mini Production ML System: Telco Customer Churn (Option A)
 
 End-to-end churn system: leak-free preprocessing, cost-aware LightGBM, FastAPI service, batch CLI,
-latency/throughput profiling and PSI/KS drift monitoring. Built for BITS WILP *ML Model Engineering* Graded Assignment 1.
+latency/throughput profiling and PSI/KS drift monitoring.
 
 ## Setup (Python 3.12)
 ```bash
