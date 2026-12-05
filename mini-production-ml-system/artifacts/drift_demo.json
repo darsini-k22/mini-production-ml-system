@@ -1,0 +1,244 @@
+{
+  "control_test": {
+    "features": {
+      "tenure": {
+        "psi": 0.0068,
+        "ks_stat": 0.0195,
+        "ks_p": 0.9023359359174856,
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "MonthlyCharges": {
+        "psi": 0.0078,
+        "ks_stat": 0.0259,
+        "ks_p": 0.6240368519781357,
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "TotalCharges": {
+        "psi": 0.011,
+        "ks_stat": 0.0326,
+        "ks_p": 0.33589540094149023,
+        "missing_rate": 0.0021,
+        "status": "OK"
+      },
+      "SeniorCitizen": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "Partner": {
+        "psi": 0.0002,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "Dependents": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "PhoneService": {
+        "psi": 0.0001,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "MultipleLines": {
+        "psi": 0.0001,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "InternetService": {
+        "psi": 0.0002,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "OnlineSecurity": {
+        "psi": 0.0003,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "OnlineBackup": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "DeviceProtection": {
+        "psi": 0.0028,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "TechSupport": {
+        "psi": 0.0012,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "StreamingTV": {
+        "psi": 0.0078,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "StreamingMovies": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "Contract": {
+        "psi": 0.0008,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "PaperlessBilling": {
+        "psi": 0.0003,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "PaymentMethod": {
+        "psi": 0.0017,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      }
+    },
+    "n": 1409,
+    "score_psi": 0.0093,
+    "score_status": "OK",
+    "n_alert": 0,
+    "n_warn": 0,
+    "retrain_trigger": false
+  },
+  "simulated_drift": {
+    "features": {
+      "tenure": {
+        "psi": 2.2841,
+        "ks_stat": 0.3685,
+        "ks_p": 2.1226839803282893e-100,
+        "missing_rate": 0.0,
+        "status": "ALERT"
+      },
+      "MonthlyCharges": {
+        "psi": 1.1175,
+        "ks_stat": 0.2493,
+        "ks_p": 1.3006139075247064e-45,
+        "missing_rate": 0.0,
+        "status": "ALERT"
+      },
+      "TotalCharges": {
+        "psi": 0.011,
+        "ks_stat": 0.0326,
+        "ks_p": 0.33589540094149023,
+        "missing_rate": 0.0021,
+        "status": "OK"
+      },
+      "SeniorCitizen": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "Partner": {
+        "psi": 0.0002,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "Dependents": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "PhoneService": {
+        "psi": 0.0001,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "MultipleLines": {
+        "psi": 0.0001,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "InternetService": {
+        "psi": 0.0002,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "OnlineSecurity": {
+        "psi": 0.0003,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "OnlineBackup": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "DeviceProtection": {
+        "psi": 0.0028,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "TechSupport": {
+        "psi": 0.0012,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "StreamingTV": {
+        "psi": 0.0078,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "StreamingMovies": {
+        "psi": 0.0005,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "Contract": {
+        "psi": 0.0967,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "PaperlessBilling": {
+        "psi": 0.0003,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      },
+      "PaymentMethod": {
+        "psi": 0.0017,
+        "unseen_categories": [],
+        "missing_rate": 0.0,
+        "status": "OK"
+      }
+    },
+    "n": 1409,
+    "score_psi": 0.11,
+    "score_status": "WARN",
+    "n_alert": 2,
+    "n_warn": 0,
+    "retrain_trigger": true
+  }
+}
