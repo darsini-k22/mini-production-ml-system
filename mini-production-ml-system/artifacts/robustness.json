@@ -1,0 +1,62 @@
+[
+  {
+    "case": "Baseline valid record",
+    "http_status": 200,
+    "outcome": "p=0.859 mode=model"
+  },
+  {
+    "case": "Missing TotalCharges",
+    "http_status": 200,
+    "outcome": "p=0.785 mode=model warn=1"
+  },
+  {
+    "case": "Missing tenure and Contract",
+    "http_status": 200,
+    "outcome": "p=0.737 mode=model warn=1"
+  },
+  {
+    "case": "Only customerID supplied",
+    "http_status": 200,
+    "outcome": "p=0.593 mode=model warn=1"
+  },
+  {
+    "case": "Unseen category (Contract='Lifetime')",
+    "http_status": 200,
+    "outcome": "p=0.495 mode=model warn=1"
+  },
+  {
+    "case": "Unseen payment method",
+    "http_status": 200,
+    "outcome": "p=0.847 mode=model warn=1"
+  },
+  {
+    "case": "Extreme but plausible MonthlyCharges=999",
+    "http_status": 200,
+    "outcome": "p=0.877 mode=model"
+  },
+  {
+    "case": "Extreme tenure=500 (out of range)",
+    "http_status": 422,
+    "outcome": "rejected (422 validation error)"
+  },
+  {
+    "case": "Negative MonthlyCharges",
+    "http_status": 422,
+    "outcome": "rejected (422 validation error)"
+  },
+  {
+    "case": "Wrong type: tenure='abc'",
+    "http_status": 422,
+    "outcome": "rejected (422 validation error)"
+  },
+  {
+    "case": "Unknown extra field",
+    "http_status": 422,
+    "outcome": "rejected (422 validation error)"
+  },
+  {
+    "case": "Model scoring failure injected",
+    "http_status": 200,
+    "outcome": "p=1.000 mode=fallback_heuristic"
+  }
+]
